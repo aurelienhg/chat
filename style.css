@@ -1,0 +1,230 @@
+body {
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1877f2, #6a11cb);
+    color: #333;
+    margin: 0;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+   width: 8px;
+}
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #6a11cb, #1877f2);
+    border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #1877f2, #6a11cb);
+}
+
+/* Formulaire */
+.form_connexion_inscription {
+    display: flex;
+    flex-direction: column;
+    width: 350px;
+    padding: 25px;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.form_connexion_inscription .message_error {
+    color: #e63946;
+    font-size: 14px;
+}
+
+.form_connexion_inscription label { 
+    margin: 5px 0;
+    font-weight: 500;
+    color: #444;
+}
+
+.form_connexion_inscription input {
+    padding: 10px;
+    outline: 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: border 0.3s ease;
+}
+
+.form_connexion_inscription input:focus {
+    border: 1px solid #6a11cb;
+    box-shadow: 0 0 6px rgba(106, 17, 203, 0.4);
+}
+
+.form_connexion_inscription input[type='submit'] {
+    margin-top: 20px;
+    background: linear-gradient(135deg, #1877f2, #6a11cb);
+    border: none;
+    color: #fff;
+    padding: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.form_connexion_inscription input[type='submit']:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(24, 119, 242, 0.4);
+}
+
+.form_connexion_inscription .link {
+    margin-top: 15px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.link a {
+    color: #6a11cb;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.link a:hover {
+    color: #1877f2;
+    text-decoration: underline;
+}
+
+/* Chat */
+.chat {
+    background: #fff;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.button-email {
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.Deconnexion_btn { 
+    padding: 8px 20px;
+    color: #fff;
+    background: linear-gradient(135deg, #1877f2, #6a11cb);
+    font-size: 13px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.Deconnexion_btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(106, 17, 203, 0.3);
+}
+
+/* Messages */
+.message_box {
+    min-height: 360px;
+    max-height: 360px;
+    min-width: 400px;
+    margin: 10px 0;
+    overflow: auto;
+    padding: 10px;
+    border-top: 2px solid #eee;
+}
+
+.message_box .message {
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 10px;
+    width: fit-content;
+    max-width: 75%;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.message_box .message span {
+    font-weight: bold;
+    font-size: 14px;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.message_box p {
+    word-break: break-word;
+    font-size: 13px;
+}
+
+.your_message {
+    border: 1px solid #1877f2;
+    background: rgba(24, 119, 242, 0.1);
+    border-radius: 12px 12px 12px 0;
+}
+
+.your_message span {
+    color: #1877f2;
+}
+
+.other_message {
+    border: 1px solid #353535;
+    background: #313131;
+    margin-left: auto;
+    border-radius: 12px 12px 0 12px;
+}
+
+.other_message span {
+    color: #555;
+}
+
+.date {
+    font-size: 11px;
+    color: #999;
+    margin-top: 3px;
+    display: block;
+}
+
+/* Envoi de message */
+.send_message {
+    border-top: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.send_message textarea {
+    width: 100%;
+    resize: none;
+    border-radius: 8px;
+    outline: 0;
+    padding: 8px;
+    font-size: 13px;
+    border: 1px solid #ccc;
+    transition: border 0.3s ease;
+}
+
+.send_message textarea:focus {
+    border: 1px solid #6a11cb;
+    box-shadow: 0 0 6px rgba(106, 17, 203, 0.3);
+}
+
+.send_message input[type='submit'] {
+    width: 100%;
+    padding: 10px 0;
+    margin-top: 10px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #1877f2, #6a11cb);
+    color: #fff;
+    font-size: 13px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.send_message input[type='submit']:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(24, 119, 242, 0.4);
+}
