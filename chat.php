@@ -1,3 +1,11 @@
+<?php
+    session_start();
+
+    // je sécurise ma page en vérifiant que la variable de session "user" existe
+    if(!isset($_SESSION['user'])) {
+        header("location:index.php");
+    }
+?>
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -9,8 +17,8 @@
 <body>
     <div class="chat">
         <div class="button-email">
-            <span>aurelienhugou@gmail.com</span>
-            <a href="" class="deconnexion_btn">Déconnexion</a>
+            <span><?= $_SESSION['user']; ?></span>
+            <a href="deconnexion.php" class="deconnexion_btn">Déconnexion</a>
 
         </div>
         <div class="message_box">
